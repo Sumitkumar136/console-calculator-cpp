@@ -216,7 +216,7 @@ You can add screenshots of the program output here.
 Example:
 
 ```
-screenshots/calculator_output.png
+
 ```
 
 ---
